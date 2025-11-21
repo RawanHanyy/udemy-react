@@ -1,16 +1,133 @@
-body { margin: 0; font-family: Arial, sans-serif; }
-.navbar { display: flex; align-items: center; padding: 10px 20px; border-bottom: 1px solid #ccc; gap: 15px; }
-.logo { font-weight: bold; font-size: 24px; }
-.search-bar { flex-grow: 1; padding: 10px; border-radius: 20px; border: 1px solid #000; }
-.nav-links span { margin: 0 10px; font-size: 14px; cursor: pointer; }
-.auth-buttons .btn { padding: 8px 16px; border: 1px solid #000; font-weight: bold; cursor: pointer; margin-left: 5px; }
-.signup { background-color: #000; color: white; }
-.hero { background-color: #f7f9fa; padding: 40px; height: 300px; display: flex; align-items: center; position: relative; }
-.hero-content { background: white; padding: 20px; width: 400px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-.courses-section { padding: 20px; }
-.course-container { display: flex; gap: 20px; margin-top: 20px; }
-.course-card { width: 240px; }
-.course-card img { width: 100%; }
-.course-card h3 { font-size: 16px; margin: 5px 0; }
-.partners-section { background-color: #f7f9fa; padding: 20px; text-align: center; margin-top: 40px; }
-.logos { display: flex; justify-content: center; gap: 30px; color: #6a6f73; font-weight: bold; margin-top: 10px; }
+/* General Styles & Font */
+body {
+  margin: 0;
+  /* Da el font el shabh Udemy */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: #1c1d1f;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  gap: 15px;
+  background: white;
+  z-index: 100;
+  position: relative;
+}
+.logo img { display: block; }
+.search-container { flex-grow: 1; }
+.search-bar {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: 1px solid #1c1d1f;
+  background: #f7f9fa;
+  font-size: 14px;
+}
+.nav-links span { margin: 0 10px; font-size: 14px; cursor: pointer; color: #1c1d1f; }
+.nav-links span:hover { color: #5624d0; }
+.auth-buttons .btn {
+  padding: 10px 20px;
+  border: 1px solid #1c1d1f;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 14px;
+}
+.login { background: white; }
+.signup { background-color: #1c1d1f; color: white; }
+
+/* Hero Section */
+.hero {
+  background-color: #f7f9fa;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  position: relative;
+  /* Background Image on the Right */
+  background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1000&q=80');
+  background-size: 50%;
+  background-repeat: no-repeat;
+  background-position: right center;
+}
+.hero-content {
+  background: white;
+  padding: 24px;
+  width: 400px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+.hero h1 { font-size: 32px; margin: 0 0 10px 0; font-weight: bold; font-family: Georgia, serif; }
+.hero p { font-size: 16px; line-height: 1.4; margin: 0; }
+
+/* Courses Section */
+.courses-section { padding: 40px 24px; }
+.courses-section h2 { font-weight: bold; font-size: 24px; margin-bottom: 10px; }
+.courses-section p { margin-bottom: 20px; font-size: 16px; color: #1c1d1f; }
+
+.explore-btn {
+  padding: 10px 15px;
+  border: 1px solid #1c1d1f;
+  background: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.course-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto; /* Allows scrolling if many courses */
+}
+
+.course-card {
+  min-width: 240px; /* Fixed width */
+  width: 240px;
+  cursor: pointer;
+}
+
+.course-card img {
+  width: 100%;
+  height: 135px;    /* 1. Fixed Height: Lazem kolohom yb2o nafs el toul */
+  object-fit: cover; /* 2. Crop: 3shan el sora matmotsh w tb2a 7elwa */
+  border: 1px solid #d1d7dc;
+  margin-bottom: 8px;
+}
+
+.course-card h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+  line-height: 1.2;
+  /* Limit text to 2 lines so titles don't push content down */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.instructor { font-size: 12px; color: #6a6f73; margin: 4px 0; }
+.rating { font-weight: bold; font-size: 14px; color: #b4690e; margin-bottom: 5px; }
+.price { font-weight: bold; font-size: 16px; }
+
+/* Partners Section */
+.partners-section {
+  background-color: #f7f9fa;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+.trusted-text { color: #6a6f73; margin-bottom: 20px; }
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  color: #6a6f73;
+  font-weight: bold;
+  font-size: 19px;
+}

@@ -3,10 +3,10 @@ import './App.css';
 
 // 1. DATA (Dummy Data zay ma talab)
 const courses = [
-  { id: 1, title: "The AI Engineer Course 2025", instructor: "365 Careers", rating: 4.6, price: "E£349.99", image: "https://img-c.udemycdn.com/course/240x135/5675922_60ff.jpg" },
-  { id: 2, title: "Intro to AI Agents", instructor: "365 Careers", rating: 4.4, price: "E£349.99", image: "https://img-c.udemycdn.com/course/240x135/5258582_7269_3.jpg" },
-  { id: 3, title: "AI Foundations", instructor: "Rahul Singh", rating: 5.0, price: "E£349.99", image: "https://img-c.udemycdn.com/course/240x135/5986862_3765.jpg" },
-  { id: 4, title: "Salesforce AI Guide", instructor: "Matt Gerry", rating: 4.8, price: "E£349.99", image: "https://img-c.udemycdn.com/course/240x135/6029926_1c18.jpg" }
+  { id: 1, title: "The AI Engineer Course 2025", instructor: "365 Careers", rating: 4.6, price: "E£349.99", image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500&q=80" },
+  { id: 2, title: "Intro to AI Agents", instructor: "365 Careers", rating: 4.4, price: "E£349.99", image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=500&q=80" },
+  { id: 3, title: "AI Foundations", instructor: "Rahul Singh", rating: 5.0, price: "E£349.99", image: "https://images.unsplash.com/photo-1655720357761-f18ea9e5e7e6?w=500&q=80" },
+  { id: 4, title: "Salesforce AI Guide", instructor: "Matt Gerry", rating: 4.8, price: "E£349.99", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80" }
 ];
 
 const partners = ["Volkswagen", "Samsung", "Cisco", "Vimeo", "P&G", "Hewlett Packard", "Citi", "Ericsson"];
